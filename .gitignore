@@ -1,0 +1,5 @@
+# Env files with secrets
+.env
+.venv
+*__pycache__
+outputs
